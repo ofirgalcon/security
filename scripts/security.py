@@ -11,7 +11,6 @@ import platform
 import plistlib
 import datetime
 
-sys.path.insert(0, '/usr/local/munkireport')
 
 try:
     from munkilib import FoundationPlist  # type: ignore

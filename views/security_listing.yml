@@ -1,4 +1,4 @@
-i18n_title: security.security
+i18n_title: security.report
 js_link: module/security/js/security
 table:
   - column: machine.computer_name
