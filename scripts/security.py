@@ -11,6 +11,8 @@ import platform
 import plistlib
 import datetime
 
+sys.path.insert(0, '/usr/local/munkireport')
+
 
 try:
     from munkilib import FoundationPlist  # type: ignore
@@ -1286,7 +1288,6 @@ def main():
     cachedir = '%s/cache' % os.path.dirname(os.path.realpath(__file__))
     output_plist = os.path.join(cachedir, 'security.plist')
     try:
-        os.makedirs(cachedir, exist_ok=True)
     except Exception:
         pass
     FoundationPlist.writePlist(result, output_plist)
