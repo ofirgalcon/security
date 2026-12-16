@@ -160,7 +160,7 @@ $(document).on('appReady', function(){
         // EDR present
         $('#security-edr-present').html(function(){
             if (typeof item.edr_present === 'undefined' || item.edr_present === null || item.edr_present === ''){
-                return '<span class="label label-warning">'+i18n.t('unknown')+'</span>';
+                return i18n.t('unknown');
             }
             return parseInt(item.edr_present) === 1 ? 
                 '<span class="label label-success">'+i18n.t('yes')+'</span>' : 
@@ -172,13 +172,13 @@ $(document).on('appReady', function(){
             if (item.edr_vendor){
                 return item.edr_vendor;
             }
-            return '<span class="label label-warning">'+i18n.t('unknown')+'</span>';
+            return i18n.t('unknown');
         });
 
         // EDR active
         $('#security-edr-active').html(function(){
             if (typeof item.edr_active === 'undefined' || item.edr_active === null || item.edr_active === ''){
-                return '<span class="label label-warning">'+i18n.t('unknown')+'</span>';
+                return i18n.t('unknown');
             }
             return parseInt(item.edr_active) === 1 ? 
                 '<span class="label label-success">'+i18n.t('yes')+'</span>' : 

@@ -124,7 +124,7 @@ var formatSecurityActivationLock = function(colNumber, row){
 var formatSecurityEdrBool = function(colNumber, row){
     var col = $('td:eq('+colNumber+')', row),
         colvar = col.text();
-    if(colvar === ''){ col.html('<span class="label label-warning">'+i18n.t('unknown')+'</span>'); return; }
+    if(colvar === ''){ col.text(i18n.t('unknown')); return; }
     col.html(colvar == '1' ? '<span class="label label-success">'+i18n.t('yes')+'</span>' : '<span class="label label-danger">'+i18n.t('no')+'</span>');
 }
 

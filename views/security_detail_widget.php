@@ -153,7 +153,7 @@ $(document).on('appReady', function(){
 
     var edrBoolLabel = function(value) {
         if (typeof value === 'undefined' || value === null || value === '') {
-            return '<span class="label label-warning">' + i18n.t('unknown') + '</span>';
+            return i18n.t('unknown');
         }
         return parseInt(value, 10) === 1
             ? '<span class="label label-success">' + i18n.t('yes') + '</span>'
@@ -178,7 +178,7 @@ $(document).on('appReady', function(){
                 row(i18n.t('security.gatekeeper'), labelByState(item.gatekeeper)),
                 row(i18n.t('security.sip'), labelByState(item.sip)),
                 row(i18n.t('security.edr_present'), edrBoolLabel(item.edr_present)),
-                row(i18n.t('security.edr_vendor'), item.edr_vendor ? item.edr_vendor : '<span class="label label-warning">' + i18n.t('unknown') + '</span>'),
+                row(i18n.t('security.edr_vendor'), item.edr_vendor ? item.edr_vendor : i18n.t('unknown')),
                 row(i18n.t('security.edr_active'), edrBoolLabel(item.edr_active)),
                 row(i18n.t('security.ssh_groups'), userGroupLabel(item.ssh_groups, true)),
                 row(i18n.t('security.ssh_users'), userGroupLabel(item.ssh_users, false)),
